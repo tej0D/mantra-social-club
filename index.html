@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: PAGE TITLE -->
+  <title>Mantra Social Club | Mantra Christmas Event 2025</title>
+
+  <style>
+    :root {
+      --bg: #050816;
+      --card: #050818;
+      --accent: #f97316;
+      --accent-2: #a855f7;
+      --accent-soft: rgba(249, 115, 22, 0.12);
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --border-subtle: rgba(148, 163, 184, 0.35);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at top left, rgba(249, 115, 22, 0.22), transparent 55%),
+        radial-gradient(circle at bottom right, rgba(168, 85, 247, 0.24), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+
+    /* HEADER */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(16px);
+      background: rgba(5, 8, 22, 0.9);
+      border-bottom: 1px solid rgba(15, 23, 42, 0.9);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 0;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.95rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .logo-badge {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: conic-gradient(from 180deg, #f97316, #a855f7, #22d3ee, #f97316);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      color: #fff;
+      box-shadow: 0 0 18px rgba(168, 85, 247, 0.8);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.86rem;
+    }
+
+    .nav-links a {
+      color: #cbd5f5;
+      opacity: 0.85;
+    }
+
+    .nav-links a:hover {
+      opacity: 1;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.3rem;
+      padding: 0.6rem 1.3rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f97316, #a855f7);
+      color: #fff;
+      box-shadow: 0 18px 40px rgba(168, 85, 247, 0.55);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 22px 55px rgba(168, 85, 247, 0.8);
+    }
+
+    .btn-outline {
+      border-color: var(--border-subtle);
+      color: var(--text);
+      background: rgba(5, 8, 22, 0.9);
+    }
+
+    .btn-sm {
+      padding: 0.45rem 1rem;
+      font-size: 0.8rem;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 3rem 0 2.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.4fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      margin-bottom: 1rem;
+      background: rgba(5, 8, 22, 0.9);
+    }
+
+    .hero-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 14px rgba(34, 197, 94, 0.95);
+    }
+
+    .hero-title {
+      font-size: clamp(2.4rem, 4.3vw, 3.1rem);
+      font-weight: 700;
+      margin-bottom: 0.7rem;
+    }
+
+    .hero-title span {
+      color: #f97316;
+      text-shadow: 0 0 18px rgba(249, 115, 22, 0.5);
+    }
+
+    .hero-subtitle {
+      font-size: 0.98rem;
+      color: var(--muted);
+      max-width: 33rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .hero-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.7rem;
+    }
+
+    .hero-pill {
+      padding: 0.35rem 0.85rem;
+      font-size: 0.78rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      background: rgba(5, 8, 22, 0.9);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .hero-note {
+      width: 100%;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.4rem;
+    }
+
+    /* FEATURED EVENT CARD */
+    .event-card {
+      border-radius: 1.5rem;
+      padding: 1.5rem;
+      border: 1px solid var(--border-subtle);
+      background:
+        radial-gradient(circle at top left, rgba(249, 115, 22, 0.18), transparent 55%),
+        radial-gradient(circle at bottom right, rgba(168, 85, 247, 0.22), transparent 55%),
+        rgba(5, 8, 22, 0.96);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.95);
+    }
+
+    .event-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .event-name {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+    }
+
+    .event-meta {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .event-meta strong {
+      color: var(--text);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin: 0.7rem 0 1rem;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid rgba(251, 146, 60, 0.75);
+      background: var(--accent-soft);
+      color: #fed7aa;
+    }
+
+    .note-small {
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-top: 0.55rem;
+    }
+
+    /* GENERIC SECTIONS */
+    section {
+      padding: 2.4rem 0;
+      border-top: 1px solid rgba(15, 23, 42, 0.95);
+    }
+
+    .section-title {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+    }
+
+    .section-headline {
+      font-size: 1.35rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 1.6rem;
+    }
+
+    .p-muted {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* CARDS */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.3rem;
+    }
+
+    .card {
+      border-radius: 1rem;
+      border: 1px solid var(--border-subtle);
+      background: rgba(5, 8, 22, 0.96);
+      padding: 1rem;
+      font-size: 0.86rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .card-tag {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+    }
+
+    .card-title {
+      font-size: 0.98rem;
+      font-weight: 600;
+    }
+
+    .card-meta {
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    .card-footer {
+      margin-top: 0.4rem;
+      font-size: 0.78rem;
+      color: #c4b5fd;
+    }
+
+    /* JOIN / CONTACT */
+    .join-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 1.6rem;
+      align-items: center;
+    }
+
+    .contact-item {
+      margin-bottom: 0.7rem;
+      font-size: 0.9rem;
+    }
+
+    .contact-label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      display: block;
+      margin-bottom: 0.1rem;
+    }
+
+    .contact-link {
+      color: #f97316;
+      font-size: 0.9rem;
+      word-break: break-all;
+    }
+
+    .social-placeholder {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    /* RULES / FAQ STYLE */
+    .rule-list {
+      list-style: none;
+      padding-left: 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .rule-list li {
+      margin-bottom: 0.45rem;
+      position: relative;
+      padding-left: 1.1rem;
+    }
+
+    .rule-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #f97316;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 1.3rem 0 1.8rem;
+      border-top: 1px solid rgba(15, 23, 42, 0.95);
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.6rem;
+      }
+
+      .nav-links {
+        gap: 0.8rem;
+      }
+
+      .hero {
+        padding-top: 2.5rem;
+      }
+
+      .two-column,
+      .join-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">
+          <span class="logo-badge">M</span>
+          <!-- EDIT: BRAND NAME -->
+          MANTRA SOCIAL CLUB
+        </div>
+        <div class="nav-links">
+          <a href="#top">Home</a>
+          <a href="#event">Event</a>
+          <a href="#for-people">For Audience</a>
+          <a href="#for-business">For Business</a>
+          <a href="#join">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="container hero">
+      <div>
+        <div class="hero-tag">
+          <span class="hero-dot"></span>
+          Curated social events · Hyderabad
+        </div>
+
+        <!-- EDIT: MAIN HERO TEXT -->
+        <h1 class="hero-title">
+          <span>Mantra Social Club</span><br />
+          Real people. Real vibes. Real nights.
+        </h1>
+
+        <p class="hero-subtitle">
+          A private social experience for people who want good energy, mature
+          crowd, and memorable nights—without the usual chaos.
+        </p>
+
+        <div class="hero-list">
+          <span class="hero-pill">Mixed but mature crowd</span>
+          <span class="hero-pill">Curated entries only</span>
+          <span class="hero-pill">Safe, fun, no drama</span>
+        </div>
+
+        <div class="hero-actions">
+          <!-- EDIT: WHATSAPP CTA (AUDIENCE) -->
+          <a
+            class="btn btn-primary"
+            href="https://wa.me/918919934230?text=Hey%2C%20I%20want%20to%20book%20my%20slot%20for%20the%20Mantra%20Christmas%20Event."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Book your slot on WhatsApp
+          </a>
+
+          <!-- EDIT: INSTAGRAM LATER -->
+          <a class="btn btn-outline" href="#" onclick="alert('comming soon.'); return false;">
+            Follow on Instagram
+          </a>
+
+          <p class="hero-note">
+            For both audience and business owners: first contact happens on WhatsApp.
+          </p>
+        </div>
+      </div>
+
+      <!-- FEATURED EVENT CARD -->
+      <aside class="event-card" id="event">
+        <div class="event-label">Next Event</div>
+
+        <!-- EDIT: EVENT NAME -->
+        <div class="event-name">Mantra Christmas Event 2025</div>
+
+        <!-- EDIT: EVENT DETAILS -->
+        <p class="event-meta">
+          <strong>Date:</strong> 25 December 2025
+        </p>
+        <p class="event-meta">
+          <strong>Time:</strong> 4:00 PM onwards
+        </p>
+        <p class="event-meta">
+          <strong>Venue:</strong> Vaddepally Enclave Villas, Kukatpally, Hyderabad
+        </p>
+
+        <div class="badge-row">
+          <span class="badge">Limited entries</span>
+          <span class="badge">Curated guest list</span>
+          <span class="badge">Stalls · Music · Social vibe</span>
+        </div>
+
+        <!-- EDIT: WHATSAPP CTA (EVENT) -->
+        <a
+          class="btn btn-primary btn-sm"
+          href="https://wa.me/918919934230?text=Hey%2C%20I%20want%20details%20and%20pricing%20for%20the%20Mantra%20Christmas%20Event%20at%20Vaddepally%20Enclave%20Villas."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ask for details on WhatsApp
+        </a>
+
+        <p class="note-small">
+          You’ll receive pricing, rules, and final instructions directly on WhatsApp.
+        </p>
+      </aside>
+    </section>
+
+    <!-- FOR AUDIENCE -->
+    <section id="for-people">
+      <div class="container">
+        <p class="section-title">For audience</p>
+        <h2 class="section-headline">If you’re coming to vibe, not to create drama.</h2>
+
+        <div class="two-column">
+          <!-- EDIT: AUDIENCE COPY -->
+          <p class="p-muted">
+            Mantra Social Club is for people who know how to enjoy, respect,
+            and still keep it real. You might come alone, with friends, or
+            as a couple—but the goal is the same: good music, good people,
+            and a night that actually feels different.
+            <br /><br />
+            Expect:
+            <br />
+            • A mixed but mature crowd<br />
+            • Icebreakers / games to help you talk to people<br />
+            • Photo moments, stalls, chill corners<br />
+            • Clear ground rules so everyone feels safe
+          </p>
+
+          <div class="card">
+            <div class="card-tag">Basic vibe code</div>
+            <div class="card-title">Simple rules. Strong energy.</div>
+            <ul class="rule-list">
+              <li>Respect people’s space. No creepy behaviour, no forcing.</li>
+              <li>No fights, no ego trips. You disturb the vibe, you’re out.</li>
+              <li>Listen to the team & volunteers. They’re there to protect the energy.</li>
+              <li>Come with an open mind—talk, laugh, participate.</li>
+            </ul>
+            <div class="card-footer">
+              If this sounds basic to you, you’re already our type of person.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOR BUSINESS OWNERS -->
+    <section id="for-business">
+      <div class="container">
+        <p class="section-title">For business owners</p>
+        <h2 class="section-headline">Bring your brand into the Mantra crowd.</h2>
+
+        <div class="two-column">
+          <!-- EDIT: BUSINESS OWNER COPY -->
+          <p class="p-muted">
+            If you’re a brand that fits a young, social, urban crowd, Mantra
+            Social Club events can be your live showroom.
+            <br /><br />
+            Ideal for:
+            <br />
+            • Food & beverage brands<br />
+            • Clothing & streetwear<br />
+            • Skincare, lifestyle, accessories<br />
+            • Creative services & experiences
+            <br /><br />
+            You don’t just “rent a table”. You become part of the energy people
+            remember from the night.
+          </p>
+
+          <div class="card">
+            <div class="card-tag">What you get</div>
+            <div class="card-title">Stalls with real footfall.</div>
+            <p class="card-meta">
+              For this edition, we are offering <strong>stalls</strong> for
+              selected businesses inside the venue.
+            </p>
+            <p class="card-meta">
+              You get direct interaction with the audience and visibility during
+              games, announcements, and content being captured.
+            </p>
+            <!-- EDIT: WHATSAPP CTA (BUSINESS) -->
+            <a
+              class="btn btn-primary btn-sm"
+              style="margin-top: 0.6rem; align-self: flex-start;"
+              href="https://wa.me/918919934230?text=Hey%2C%20I%27m%20a%20business%20owner%20and%20I%20want%20stall%20details%20for%20the%20Mantra%20Christmas%20Event."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Register your business on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY MANTRA EXISTS -->
+    <section>
+      <div class="container">
+        <p class="section-title">Why Mantra</p>
+        <h2 class="section-headline">Why Mantra Social Club exists.</h2>
+
+        <!-- EDIT: WHY MANTRA COPY -->
+        <div class="two-column">
+          <p class="p-muted">
+            Mantra was born from a simple thought: most places are either too
+            random, too loud, or too fake. You stand in a corner, scroll your
+            phone, and go home feeling the same.
+            <br /><br />
+            Here, we focus on:
+            <br />
+            • Real interactions<br />
+            • Clean energy<br />
+            • A crowd that values respect as much as fun
+          </p>
+
+          <p class="p-muted">
+            We keep entries limited, we watch the vibe, and we’re not scared to
+            say “no” if someone doesn’t fit the energy.
+            <br /><br />
+            Mantra Social Club will grow event by event, person by person—but
+            the core idea stays same: a social space where you can enjoy
+            without switching off your self-respect.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN / CONTACT -->
+    <section id="join">
+      <div class="container">
+        <p class="section-title">Join / contact</p>
+        <h2 class="section-headline">Get on the Mantra list.</h2>
+
+        <div class="join-grid">
+          <div>
+            <!-- EDIT: WHATSAPP CONTACT -->
+            <div class="contact-item">
+              <span class="contact-label">WhatsApp (primary)</span>
+              <a
+                class="contact-link"
+                href="https://wa.me/918919934230?text=Hey%2C%20I%20want%20to%20know%20about%20Mantra%20Social%20Club%20and%20the%20Christmas%20Event."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                +91 89199 34230
+              </a>
+            </div>
+            <!-- EDIT: EMAIL CONTACT -->
+<div class="contact-item">
+  <span class="contact-label">Email</span>
+  <a
+    class="contact-link"
+    href="mailto:contact.mantra.in@gmail.com"
+  >
+    contact.mantra.in@gmail.com
+  </a>
+</div>
+
+            <!-- EDIT: INSTAGRAM HANDLE LATER -->
+            <div class="contact-item">
+              <span class="contact-label">Instagram</span>
+              <span class="social-placeholder">
+                Add your Instagram handle & link here later (e.g. @mantrasocialclub)
+              </span>
+            </div>
+
+            <p class="p-muted" style="margin-top: 0.9rem;">
+              When you message, mention if you’re:
+              <br />
+              • Coming as audience, or<br />
+              • Contacting as a business owner for stalls.
+            </p>
+
+            <p class="p-muted" style="margin-top: 0.7rem;">
+              Entries are limited. First come, first curated.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-tag">How to message</div>
+            <div class="card-title">Copy-paste this on WhatsApp:</div>
+            <p class="card-meta">
+              “Hey, my name is [your name], I’m [age], and I want to
+              join the Mantra Christmas Event as [audience / business].”
+            </p>
+            <div class="card-footer">
+              This helps us respond faster and keep things organised.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Mantra Social Club. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
